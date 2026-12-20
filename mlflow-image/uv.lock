@@ -1205,7 +1205,7 @@ wheels = [
 
 [[package]]
 name = "mlflow"
-version = "3.17.1"
+version = "3.18.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
@@ -1229,9 +1229,9 @@ dependencies = [
     { name = "sqlalchemy" },
     { name = "waitress", marker = "sys_platform == 'win32'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/6e/30/953491ffbd83c90aba4a72c8a68c03ea16a8b016050557094d059268bf7d/mlflow-3.17.1.tar.gz", hash = "sha256:b41225845f200968bfeb015c48ad9e57a02f3bf4cee246fb04a75325728c21d8", size = 11158262, upload-time = "2026-10-13T09:00:18.681Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/81/25/eff53981460ab77f703db9290ec19f5da1ec167068a29eded557f4bf672e/mlflow-3.18.2.tar.gz", hash = "sha256:e4f81bcc94fa1342529cf9778a2c6f42768f684b20f7123f199683ff04ea1335", size = 11716487, upload-time = "2026-12-17T07:11:55.859Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a4/64/ee5ca7500b3f4ca187b7c0c2f080a029eed1df7f22b334391587979b23dc/mlflow-3.17.1-py3-none-any.whl", hash = "sha256:726bf7feac25dbdb5b3098bf20b86574393bb75468eef721902ec025e724752f", size = 12004276, upload-time = "2026-10-13T09:00:14.749Z" },
+    { url = "https://files.pythonhosted.org/packages/59/bb/43e819c237558564e98982dfb626b16ab024fb66e22ee23c577760c12541/mlflow-3.18.2-py3-none-any.whl", hash = "sha256:4629b3369cf9dd41844b2782df206d6ee17f64d4eae93ad729dea39198cc1113", size = 12633342, upload-time = "2026-12-17T07:11:52.908Z" },
 ]
 
 [package.optional-dependencies]
@@ -1241,6 +1241,7 @@ extras = [
     { name = "botocore" },
     { name = "google-cloud-storage" },
     { name = "kubernetes" },
+    { name = "paramiko" },
     { name = "prometheus-flask-exporter" },
     { name = "pyarrow" },
     { name = "pysftp" },
@@ -1264,7 +1265,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "mlflow", extras = ["extras"], specifier = "~=3.17.1" },
+    { name = "mlflow", extras = ["extras"], specifier = "~=3.18.2" },
     { name = "psycopg2-binary", specifier = "~=2.9.12" },
 ]
 
@@ -1276,7 +1277,7 @@ dev = [
 
 [[package]]
 name = "mlflow-skinny"
-version = "3.17.1"
+version = "3.18.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyio" },
@@ -1294,6 +1295,7 @@ dependencies = [
     { name = "protobuf" },
     { name = "pydantic" },
     { name = "python-dotenv" },
+    { name = "python-multipart" },
     { name = "pyyaml" },
     { name = "requests" },
     { name = "sqlparse" },
@@ -1301,14 +1303,14 @@ dependencies = [
     { name = "typing-extensions" },
     { name = "uvicorn" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c7/b3/a72208dd21b7b8345d3d15eafa8d5d2897d36e21420e22d290fad5775aa4/mlflow_skinny-3.17.1.tar.gz", hash = "sha256:c4587083811f638d9c2e6e8ab7caabbccc51ccc09de2c87a503913b32bbfd7bf", size = 3483742, upload-time = "2026-10-13T08:58:49.651Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/f9/63/c09dd157da4fb39ef8ab1612b344a153b0122ff76c37e77166f6e6c42d61/mlflow_skinny-3.18.2.tar.gz", hash = "sha256:5de5a33218edd2b04ec20e62982bc3dbf42f4ab34b143a2e3626b32be1f17dc9", size = 3767857, upload-time = "2026-12-17T07:11:32.214Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/0f/54/d0e5e2588013d7655f9cfb3d17fff4760c22652ce628b57ae4ac0fa913e6/mlflow_skinny-3.17.1-py3-none-any.whl", hash = "sha256:7374adf971e06f77f861dd8196c50e344557728b643192c665f0603c19a8d146", size = 4105632, upload-time = "2026-10-13T08:58:47.785Z" },
+    { url = "https://files.pythonhosted.org/packages/2d/8d/d863750ba87217324a03b7540323828af797cfee80c40b22df3cd4bafe30/mlflow_skinny-3.18.2-py3-none-any.whl", hash = "sha256:a5320f7790f6b094629e30acc0b5710da271c4e594336a0c15f859d0acb4c8ef", size = 4439808, upload-time = "2026-12-17T07:11:30.223Z" },
 ]
 
 [[package]]
 name = "mlflow-tracing"
-version = "3.17.1"
+version = "3.18.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cachetools" },
@@ -1320,9 +1322,9 @@ dependencies = [
     { name = "protobuf" },
     { name = "pydantic" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/4c/da/e226d475789bbb8caf68aafa3cbf2b715e5f6eda00f7f659b7eda6fba1ef/mlflow_tracing-3.17.1.tar.gz", hash = "sha256:c154492045b5f3544ab07fd9ab9d7c07febfb53065d43f1a07f33a31c46b3505", size = 1688196, upload-time = "2026-10-13T08:59:23.98Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/64/91/d1a17b55ede41c074f1ab51f2c97a2a05b458b43309dfb9492142ab8d916/mlflow_tracing-3.18.2.tar.gz", hash = "sha256:c893d8c3475d982961ef96827e722cf273bc27b1356adfc39fd14ec1c0b2e3b6", size = 1770685, upload-time = "2026-12-17T07:11:43.121Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ce/19/2ba5a327efa9a45ea46c927103a7c57b24441375d8b3435f6b27d187ac91/mlflow_tracing-3.17.1-py3-none-any.whl", hash = "sha256:4f6405e48efdf9330101aa059383103e1e15559664ec792290b9b95556f9e851", size = 1981200, upload-time = "2026-10-13T08:59:22.314Z" },
+    { url = "https://files.pythonhosted.org/packages/ef/8e/b24d0ac190ec69aa8aabc915f19e0ea139030945a109ceeb847e433b2a2f/mlflow_tracing-3.18.2-py3-none-any.whl", hash = "sha256:3a2232f393695617eac36ba6b5783d55a0c8874442c37c824b033a7702c05159", size = 2074664, upload-time = "2026-12-17T07:11:41.094Z" },
 ]
 
 [[package]]
@@ -1937,6 +1939,15 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/82/ed/0301aeeac3e5353ef3d94b6ec08bbcabd04a72018415dcb29e588514bba8/python_dotenv-1.2.2.tar.gz", hash = "sha256:2c371a91fbd7ba082c2c1dc1f8bf89ca22564a087c2c287cd9b662adde799cf3", size = 50135, upload-time = "2026-03-01T16:00:26.196Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/0b/d7/1959b9648791274998a9c3526f6d0ec8fd2233e4d4acce81bbae76b44b2a/python_dotenv-1.2.2-py3-none-any.whl", hash = "sha256:1d8214789a24de455a8b8bd8ae6fe3c6b69a5e3d64aa8a8e5d68e694bbcb285a", size = 22101, upload-time = "2026-03-01T16:00:25.09Z" },
+]
+
+[[package]]
+name = "python-multipart"
+version = "0.0.35"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/e8/c3/0ab30e9283ce5cb4f6cf45f7153d26ca0ccd3b019559abbc3ef9257aedda/python_multipart-0.0.35.tar.gz", hash = "sha256:86f89438d8d34a063fb1cc39473cbfdc10795ac9abdfc6be5f45f7c9374f8730", size = 54313, upload-time = "2026-12-17T07:36:05.893Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/f2/fa/dfa67b3899e9d32402f0be018c28b591f45e43d533e1dbb672932616f6ee/python_multipart-0.0.35-py3-none-any.whl", hash = "sha256:1c111bf3bc0581c29af572ebc35a280f61b655d973c25e17711b2b220714c7fa", size = 32916, upload-time = "2026-12-17T07:36:04.646Z" },
 ]
 
 [[package]]
